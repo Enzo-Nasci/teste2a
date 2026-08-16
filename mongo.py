@@ -4,7 +4,7 @@ from pymongo import MongoClient
 conexao = MongoClient('mongodb://localhost:27017')
 
 
-banco_do_sistema = conexao["dbPython"]
+banco_do_sistema = conexao["dbPython"]aa
 
 collection_alunos = banco_do_sistema["alunos"]
 
